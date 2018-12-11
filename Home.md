@@ -1,3 +1,9 @@
 Welcome to the ECE-287-Brick-Buster wiki!
 
-This report contains a high level description of our project, background information on the program, hardware, and game concept we used, the process by which we built the game and the various challenges we overcame, the final results of our game at the end of the semester, including pictures and videos, a conclusion, and citations.
+This report contains:
+1) A high level description of our project.
+2) Background information on ECE 287, our thought process in proposing the project, and the game concept we used.
+3) A description of the project, the process by which we built it, and the various challenges we overcame.
+4) The final results of our project at the end of the semester, including pictures and videos, and a conclusion.
+5) Citations for borrowed design elements.
+
