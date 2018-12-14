@@ -14,3 +14,11 @@ We drew our objects as squares/rectangles by defining one pixel (named x_object 
 
 Defining Collisions: 
 We defined collisions by identifying the x and y coordinates of each brick, ball, paddle, and border. Whenever a set of coordinates of the ball overlapped with those of another object, the ball would process that information, and bounce in an appropriate direction.
+
+Finite State Machines:
+We had three main finite state machines, one to control the motion of the ball, one to control the motion of the paddle, and one to control which screen was being displayed.
+
+Adding levels:
+Adding levels was tricky. Initially, we wanted to reuse the code from level one and simply "add features". After many attempts, we decided to resort to the long and repetitive technique of adding on to the original state machine with level 2 versions of each action. To get to from level zero to level one you must first win level zero and go through a "LEVEL UP" screen. Once you win level two you win the game and come to a "WINNER!" screen. If  you lose at any point you come to a "LOSER!" screen.
+
+Potential additions:
