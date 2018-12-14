@@ -18,14 +18,16 @@ We defined collisions by identifying the x and y coordinates of each brick, ball
 We had three main finite state machines, one to control the motion of the ball, one to control the motion of the paddle, and one to control which screen was being displayed.
 ### Ball Motion:
 The ball starts each level resting on top of the paddle in the center of the screen. The user can decide what direction the ball will begin moving using switches SW[17], SW[16], and SW[15]. Depending on the chosen switch, the ball will then proceed to move at either an angle of 135 degrees, up, or 45 degrees respectively. Once the game has begun, the ball will continue to move in one of six directions: up and down, and at angles of 45, 135, 225, and 315 degrees. With each collision, the ball will move to a new state, altering its direction.    
-An example of one of the these states can be seen below:
+An example of one of the these states (combinational and sequential) can be seen below:
 
 ![w](https://github.com/mitche61/ECE-287-Brick-Buster/blob/master/ball_move_up.PNG)
 
 ![x](https://github.com/mitche61/ECE-287-Brick-Buster/blob/master/ball_move_up2.PNG)
 
 ### Paddle Motion:
-As previously mentioned, whenever the 
+Unlike the balls motion, the motion of the paddle was purely defined by the user input and the paddles location on the screen. When the user presses KEY[1], if the paddle isn't already pressed against the left side of the screen, the paddle will slowly increment to the left. Similarly, when the user presses KEY[0], if the paddle isn't already pressed against the right side of the screen, the paddle will slowly increment to the left. This motion was accomplished using an always block and a module, as seen below:
+
+
 ### Screen Display:
 
 ## Adding levels:
