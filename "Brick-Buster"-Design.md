@@ -22,6 +22,8 @@ An example of one of the these states can be seen below:
 
 ![w](https://github.com/mitche61/ECE-287-Brick-Buster/blob/master/ball_move_up.PNG)
 
+![x](https://github.com/mitche61/ECE-287-Brick-Buster/blob/master/ball_move_up2.PNG)
+
 ### Paddle Motion:
 As previously mentioned, whenever the 
 ### Screen Display:
