@@ -3,7 +3,7 @@ The goal of Brick Buster is to get rid of all of the bricks on the screen and to
 
 # How to Play:
 ## Inputs:
-![pic](https://github.com/mitche61/ECE-287-Brick-Buster/blob/master/IMG_5769.jpg)
+![pic](https://github.com/mitche61/ECE-287-Brick-Buster/blob/master/IMG_5772.jpg)
 ### Switches:
 * rst -- SW[0] allows you to completely reset the game. This switch must always be on high (1) when playing.
 * start_game -- SW[1] allows you to begin the game once you're on the begin game screen.
