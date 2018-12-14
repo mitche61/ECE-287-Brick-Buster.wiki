@@ -27,6 +27,9 @@ An example of one of the these states (combinational and sequential) can be seen
 ### Paddle Motion:
 Unlike the balls motion, the motion of the paddle was purely defined by the user input and the paddles location on the screen. When the user presses KEY[1], if the paddle isn't already pressed against the left side of the screen, the paddle will slowly increment to the left. Similarly, when the user presses KEY[0], if the paddle isn't already pressed against the right side of the screen, the paddle will slowly increment to the left. This motion was accomplished using an always block and a module, as seen below:
 
+![y](https://github.com/mitche61/ECE-287-Brick-Buster/blob/master/kbInput.PNG)
+
+
 
 ### Screen Display:
 
