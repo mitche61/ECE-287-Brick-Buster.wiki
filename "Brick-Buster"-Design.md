@@ -7,7 +7,7 @@ The VGA Controller was referenced from another ECE 287 project from a previous y
 
 ![q](https://github.com/mitche61/ECE-287-Brick-Buster/blob/master/VGA_generator.PNG)
 
-## Drawing Objects and Making them Move:
+## Drawing Objects:
 We drew our objects as squares/rectangles by defining one pixel (named x_object y_object) as the top left corner of the object then defining its size through the counter. For example, this statement draws the paddle and makes it a height of 15 and a width of 80: assign paddle = (xCounter >= x_pad && xCounter <= x_pad + 8'd80 && yCounter >= y_pad && yCounter <= y_pad + 8'd15);.
 
 
@@ -18,8 +18,9 @@ We defined collisions by identifying the x and y coordinates of each brick, ball
 We had three main finite state machines, one to control the motion of the ball, one to control the motion of the paddle, and one to control which screen was being displayed.
 ### Ball Motion:
 The ball starts each level resting on top of the paddle in the center of the screen. The user can decide what direction the ball will begin moving using switches SW[17], SW[16], and SW[15]. Depending on the chosen switch, the ball will then proceed to move at either an angle of 135 degrees, up, or 45 degrees respectively. Once the game has begun, the ball will continue to move in one of six directions: up and down, and at angles of 45, 135, 225, and 315 degrees. With each collision, the ball will move to a new state, altering its direction.
+An example of one of the these states can be seen below:
 ### Paddle Motion:
-
+As previously mentioned, whenever the 
 ### Screen Display:
 
 ## Adding levels:
