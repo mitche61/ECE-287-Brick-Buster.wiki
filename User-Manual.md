@@ -8,6 +8,9 @@ The goal of Brick Buster is to get rid of all of the bricks on the screen and to
 * rst -- SW[0] allows you to completely reset the game. This switch must always be on high (1) when playing.
 * start_game -- SW[1] allows you to begin the game once you're on the begin game screen.
 * begin_game -- SW[2] allows you to proceed from the "START GAME" screen to the begin game screen.
+* angle_135 -- SW[15] allows you to start a level with the ball moving at 45 degrees.
+* angle_up -- SW[16] allows you to start a level with the ball moving straight up.
+* angle_45 -- SW[17] allows you to start a level with the ball moving at 135 degrees.
 ### Buttons:
 * right -- KEY[0] allows you to move the paddle to the right. The paddle stops motion once you hit the right side of the screen.
 * left -- KEY[1] allows you to move the paddle to the left. The paddle stops motion once you hit the left side of the screen.
