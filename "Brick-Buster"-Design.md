@@ -3,6 +3,7 @@ Our "Brick Buster" game runs on six modules: "Phase_2" which executes the majori
 "Phase_2" implements all objects (ball, paddle, blocks, screen borders), all collisions (ball to block, ball to paddle, ball to screen border), a Finite State Machine for the motion of the ball and the "disappearance" of the blocks, a sequential always block for the motion of the paddle, a sequential always block to define the screen border, and a Finite State Machine for the screens. 
 
 ## VGA Controller:
+The VGA Controller was referenced from another ECE 287 project from a previous year (listed in Citations).
 
 ## Drawing Objects and Making them Move:
 We drew our objects as squares/rectangles by defining one pixel (named x_object y_object) as the top left corner of the object then defining its size through the counter. For example, this statement draws the paddle and makes it a height of 15 and a width of 80: assign paddle = (xCounter >= x_pad && xCounter <= x_pad + 8'd80 && yCounter >= y_pad && yCounter <= y_pad + 8'd15);.
