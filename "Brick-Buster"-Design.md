@@ -17,7 +17,9 @@ We defined collisions by identifying the x and y coordinates of each brick, ball
 ## Finite State Machines:
 We had three main finite state machines, one to control the motion of the ball, one to control the motion of the paddle, and one to control which screen was being displayed.
 ### Ball Motion:
+The ball starts each level resting on top of the paddle in the center of the screen. The user can decide what direction the ball will begin moving using switches SW[17], SW[16], and SW[15]. Depending on the chosen switch, the ball will then proceed to move at either an angle of 135 degrees, up, or 45 degrees respectively. Once the game has begun, the ball will continue to move in one of six directions: up and down, and at angles of 45, 135, 225, and 315 degrees. With each collision, the ball will move to a new state, altering its direction.
 ### Paddle Motion:
+
 ### Screen Display:
 
 ## Adding levels:
