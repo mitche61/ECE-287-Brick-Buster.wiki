@@ -12,7 +12,5 @@ Drawing Objects:
 We drew our objects as squares/rectangles by defining one pixel (named x_object y_object) as the top left corner of the object then defining its size through the counter. For example, this statement draws the paddle and makes it a height of 15 and a width of 80: assign paddle = (xCounter >= x_pad && xCounter <= x_pad + 8'd80 && yCounter >= y_pad && yCounter <= y_pad + 8'd15);.
 
 
-Defining Collisions: We defined collisions by
-
-
-
+Defining Collisions: 
+We defined collisions by identifying the x and y coordinates of each brick, ball, paddle, and border. Whenever a set of coordinates of the ball overlapped with those of another object, the ball would process that information, and bounce in an appropriate direction.
