@@ -29,9 +29,12 @@ Unlike the balls motion, the motion of the paddle was purely defined by the user
 
 ![y](https://github.com/mitche61/ECE-287-Brick-Buster/blob/master/kbInput.PNG)
 
-
+![z](https://github.com/mitche61/ECE-287-Brick-Buster/blob/master/Paddle_positioning.PNG)
 
 ### Screen Display:
+The screen selection was accomplished through a series of signals. These signals included start_game, begin_game, rst, status_lose, and status_win. Their implementation and usage can be seen below:
+
+
 
 ## Adding levels:
 Adding levels was tricky. Initially, we wanted to reuse the code from level one and simply "add features". After many attempts, we decided to resort to the long and repetitive technique of adding on to the original state machine with level 2 versions of each action.
