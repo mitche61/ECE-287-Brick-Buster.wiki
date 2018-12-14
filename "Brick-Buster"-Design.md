@@ -34,6 +34,7 @@ Unlike the balls motion, the motion of the paddle was purely defined by the user
 ### Screen Display:
 The screen selection was accomplished through a series of signals. These signals included start_game, begin_game, rst, status_lose, and status_win. Their implementation and usage can be seen below:
 
+![a](https://github.com/mitche61/ECE-287-Brick-Buster/blob/master/Screen_Decision.PNG)
 
 
 ## Adding levels:
