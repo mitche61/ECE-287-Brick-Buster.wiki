@@ -3,7 +3,8 @@ Our "Brick Buster" game runs on six modules: "Phase_2" which executes the majori
 "Phase_2" implements all objects (ball, paddle, blocks, screen borders), all collisions (ball to block, ball to paddle, ball to screen border), a Finite State Machine for the motion of the ball and the "disappearance" of the blocks, a sequential always block for the motion of the paddle, a sequential always block to define the screen border, and a Finite State Machine for the screens. 
 
 ## VGA Controller:
-The VGA Controller was referenced from another ECE 287 project from a previous year (listed in Citations).
+The VGA Controller was referenced from another ECE 287 project from a previous year (listed in Citations). This code is also copied below:
+
 ![q](https://github.com/mitche61/ECE-287-Brick-Buster/blob/master/VGA_generator.PNG)
 
 ## Drawing Objects and Making them Move:
