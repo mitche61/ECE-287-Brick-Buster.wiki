@@ -4,7 +4,7 @@ Our "Brick Buster" game runs on six modules: "Phase_2" which executes the majori
 
 ## VGA Controller:
 The VGA Controller was referenced from another ECE 287 project from a previous year (listed in Citations).
-![](ECE-287-Brick-Buster/VGA_generator.PNG       )
+
 
 ## Drawing Objects and Making them Move:
 We drew our objects as squares/rectangles by defining one pixel (named x_object y_object) as the top left corner of the object then defining its size through the counter. For example, this statement draws the paddle and makes it a height of 15 and a width of 80: assign paddle = (xCounter >= x_pad && xCounter <= x_pad + 8'd80 && yCounter >= y_pad && yCounter <= y_pad + 8'd15);.
