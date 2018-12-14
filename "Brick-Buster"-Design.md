@@ -16,8 +16,13 @@ We defined collisions by identifying the x and y coordinates of each brick, ball
 
 ## Finite State Machines:
 We had three main finite state machines, one to control the motion of the ball, one to control the motion of the paddle, and one to control which screen was being displayed.
+### Ball Motion:
+### Paddle Motion:
+### Screen Display:
 
 ## Adding levels:
-Adding levels was tricky. Initially, we wanted to reuse the code from level one and simply "add features". After many attempts, we decided to resort to the long and repetitive technique of adding on to the original state machine with level 2 versions of each action. To get to from level zero to level one you must first win level zero and go through a "LEVEL UP" screen. Once you win level two you win the game and come to a "WINNER!" screen. If  you lose at any point you come to a "LOSER!" screen.
+Adding levels was tricky. Initially, we wanted to reuse the code from level one and simply "add features". After many attempts, we decided to resort to the long and repetitive technique of adding on to the original state machine with level 2 versions of each action.
+### Level 0:
+### Level 1:
 
 ## Potential additions:
